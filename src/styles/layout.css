@@ -279,6 +279,19 @@ footer {
     padding-top: 64px;
   }
 
+  main::before {
+  background:
+    radial-gradient(ellipse clamp(230px, 50vw, 900px) clamp(220px, 34vh, 900px) at 19% 3%, var(--glow-left) 0%, transparent 72%),
+    radial-gradient(ellipse clamp(230px, 50vw, 900px) clamp(220px, 34vh, 900px) at 75% 3%, var(--glow-right) 0%, transparent 72%),
+
+    radial-gradient(ellipse clamp(150px, 75vw, 790px) clamp(150px, 45vh, 740px) at 50% 17%, var(--glow-right) 0%, transparent 72%),
+    radial-gradient(ellipse clamp(240px, 82vw, 900px) clamp(200px, 30vh, 740px) at 45% 24%, var(--glow-left) 0%, transparent 72%),
+
+    radial-gradient(ellipse clamp(240px, 60vw, 850px) clamp(200px, 55vh, 850px) at 75% 64%, var(--glow-right) 0%, transparent 0%),
+
+    radial-gradient(ellipse clamp(240px, 40vw, 550px) clamp(200px, 75vh, 850px) at 15% 87%, var(--glow-left) 0%, transparent 0%);
+  }
+
   header {
     padding: 0 32px;
 
