@@ -96,11 +96,11 @@ header {
 @media (max-width: 768px) {
   main::before {
   background:
-    radial-gradient(ellipse clamp(230px, 50vw, 900px) clamp(220px, 34vh, 900px) at 19% 9%, var(--glow-left) 0%, transparent 72%),
-    radial-gradient(ellipse clamp(230px, 50vw, 900px) clamp(220px, 34vh, 900px) at 75% 9%, var(--glow-right) 0%, transparent 72%),
+    radial-gradient(ellipse clamp(230px, 50vw, 900px) clamp(220px, 34vh, 900px) at 19% 7%, var(--glow-left) 0%, transparent 72%),
+    radial-gradient(ellipse clamp(230px, 50vw, 900px) clamp(220px, 34vh, 900px) at 75% 7%, var(--glow-right) 0%, transparent 72%),
 
-    radial-gradient(ellipse clamp(150px, 75vw, 790px) clamp(150px, 45vh, 740px) at 50% 20%, var(--glow-right) 0%, transparent 72%),
-    radial-gradient(ellipse clamp(240px, 82vw, 900px) clamp(200px, 30vh, 740px) at 45% 31%, var(--glow-left) 0%, transparent 72%),
+    radial-gradient(ellipse clamp(150px, 75vw, 790px) clamp(150px, 45vh, 740px) at 50% 17%, var(--glow-right) 0%, transparent 72%),
+    radial-gradient(ellipse clamp(240px, 82vw, 900px) clamp(200px, 30vh, 740px) at 45% 24%, var(--glow-left) 0%, transparent 72%),
 
     radial-gradient(ellipse clamp(240px, 60vw, 850px) clamp(200px, 55vh, 850px) at 75% 64%, var(--glow-right) 0%, transparent 0%),
 
