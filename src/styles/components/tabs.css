@@ -25,6 +25,7 @@
   background: var(--gradient-2);
   border-color: transparent;
 }
+
 @media (max-width: 768px) {
   .services-tabs {
     display: grid;
@@ -40,5 +41,32 @@
 
     font-size: 16px;
     line-height: 1.2;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .services-tabs {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .services-tab {
+    padding: 14px 22px;
+
+    font-size: 16px;
+    line-height: 1.2;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 900px) {
+  .services-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services-tab {
+    width: 100%;
   }
 }

@@ -22,7 +22,7 @@
 .about-us .section-title {
   position: absolute;
   bottom: 135px;
-  left: 528px;
+  left: calc(50% - 192.5px);
   z-index: 2;
 }
 
@@ -41,6 +41,7 @@
   font-style: italic;
   font-weight: 700;
 }
+
 @media (max-width: 768px) {
   .about-us {
     flex-direction: column;
@@ -79,6 +80,40 @@
 
     font-size: clamp(15px, 2.4vw, 18px);
     line-height: 1.4;
+  }
+
+  .about-us p br {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .about-us {
+    --about-w: min(925px, 100%);
+  }
+
+  .about-us picture {
+    width: var(--about-w);
+  }
+
+  .about-us img {
+    width: 100%;
+    height: auto;
+  }
+
+  .about-us .section-title {
+    left: calc((100% - var(--about-w)) / 2 + var(--about-w) * 0.29);
+    bottom: 145px;
+
+    font-size: clamp(40px, 5vw, 48px);
+    line-height: 1.2;
+  }
+
+  .about-us p {
+    width: calc(100% - 96px);
+    max-width: 828px;
+
+    font-size: clamp(15px, 1.8vw, 17px);
   }
 
   .about-us p br {

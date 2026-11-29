@@ -163,6 +163,7 @@
   background-clip: text;
   color: var(--purple-100);
 }
+
 @media (max-width: 768px) {
   .packages {
     flex-direction: column;

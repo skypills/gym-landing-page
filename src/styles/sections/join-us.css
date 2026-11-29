@@ -129,3 +129,13 @@
     line-height: 1.2;
   }
 }
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .join-us {
+    gap: 40px;
+  }
+
+  .join-us form {
+    padding-inline: 32px;
+  }
+}

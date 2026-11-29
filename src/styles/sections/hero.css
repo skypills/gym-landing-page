@@ -112,3 +112,18 @@
     height: 20px;
   }
 }
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-imgs {
+    height: clamp(320px, 48vw, 70vh);
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 6vw, 64px);
+    line-height: 1.2;
+  }
+
+  .hero p {
+    font-size: clamp(20px, 2.4vw, 24px);
+  }
+}

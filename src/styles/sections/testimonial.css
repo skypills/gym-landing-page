@@ -41,6 +41,7 @@
   width: 384px;
   height: 495px;
 }
+
 @media (max-width: 768px) {
   .testimonial {
     width: 100%;
@@ -86,6 +87,26 @@
     width: 100%;
     height: auto;
     aspect-ratio: 294 / 316;
+    object-fit: cover;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .testimonial {
+    width: 100%;
+    padding-inline: 32px;
+    gap: 32px;
+  }
+
+  .testimonial__text {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .testimonial-img {
+    width: clamp(240px, 34vw, 340px);
+    height: auto;
+    aspect-ratio: 384 / 495;
     object-fit: cover;
   }
 }
