@@ -45,3 +45,29 @@
 .services-panel li + li {
   margin-top: 8px;
 }
+@media (max-width: 768px) {
+  .services {
+    gap: 32px;
+    padding-inline: 24px;
+  }
+
+  .services .section-title {
+    font-size: clamp(36px, 9vw, 48px);
+    line-height: 1.15;
+  }
+
+  .services-panel {
+    width: 100%;
+  }
+
+  .services-panel h3,
+  .services-panel h4 {
+    font-size: 20px;
+    line-height: 1.25;
+  }
+
+  .services-panel p,
+  .services-panel ul {
+    font-size: 16px;
+  }
+}

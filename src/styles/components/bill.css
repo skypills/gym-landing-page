@@ -12,3 +12,15 @@
   font-size: 14px;
   line-height: 18px;
 }
+@media (max-width: 768px) {
+  .bill {
+    padding: 16px 20px;
+    font-size: 14px;
+  }
+
+  .billing-notes {
+    display: block;
+
+    font-size: 11px;
+  }
+}

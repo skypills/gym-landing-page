@@ -41,3 +41,47 @@
   font-style: italic;
   font-weight: 700;
 }
+@media (max-width: 768px) {
+  .about-us {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-end;
+    min-height: 71vw;
+    padding: 24px clamp(20px, 5.6vw, 40px);
+    overflow: hidden;
+  }
+
+  .about-us picture {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .about-us img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .about-us .section-title {
+    position: static;
+    z-index: 2;
+    margin-bottom: 12px;
+
+    font-size: clamp(30px, 7vw, 48px);
+    line-height: 1.2;
+  }
+
+  .about-us p {
+    position: static;
+    z-index: 2;
+    padding-bottom: 0;
+
+    font-size: clamp(15px, 2.4vw, 18px);
+    line-height: 1.4;
+  }
+
+  .about-us p br {
+    display: none;
+  }
+}

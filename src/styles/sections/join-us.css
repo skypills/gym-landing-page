@@ -90,3 +90,42 @@
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+@media (max-width: 768px) {
+  .join-us {
+    gap: 32px;
+  }
+
+  .join-us form {
+    gap: 40px;
+    padding-inline: 24px;
+  }
+
+  .join-subtitle {
+    padding-left: 0;
+
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .terms-agreement {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .join-us input[type='checkbox'] {
+    width: 20px;
+    height: 20px;
+  }
+
+  .terms-agreement label {
+    font-size: 12px;
+    line-height: 1.3;
+  }
+
+  .submit-btn {
+    padding: 12px;
+    font-size: 16px;
+    line-height: 1.2;
+  }
+}

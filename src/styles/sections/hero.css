@@ -67,3 +67,28 @@
   gap: 16px;
   margin-top: 32px;
 }
+
+@media (max-width: 768px) {
+  .hero-imgs {
+    height: 42vw;
+  }
+
+  .hero h1 {
+    font-size: clamp(26px, 7vw, 48px);
+    line-height: 1.2;
+  }
+
+  .hero-img--left {
+    height: 66%;
+  }
+
+  .hero-img--right {
+    height: 62%;
+  }
+
+  .hero h1,
+  .hero p,
+  .hero__actions {
+    padding-inline: 24px;
+  }
+}
