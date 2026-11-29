@@ -47,7 +47,18 @@
 
 <header>
   <nav aria-label='Main navigation'>
-    <ul class='nav-list'>
+    <a class='nav-brand' href='#home'>
+      <img class='nav-icon' src='./src/assets/icons/house.svg' alt='' width='24' height='25'>
+      Home
+    </a>
+
+    <button class='nav-toggle' type='button' aria-expanded='false' aria-controls='primary-navigation' aria-label='Open menu'>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class='nav-list' id='primary-navigation'>
       <li class='nav-item'>
         <a class='nav-link home-link' href='#home'>
           <img class='nav-icon' src='./src/assets/icons/house.svg' alt='' width='24' height='25'>

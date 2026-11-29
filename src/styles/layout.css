@@ -1,10 +1,32 @@
 main {
+  position: relative;
+  isolation: isolate;
+
   display: flex;
   flex: 1;
   flex-direction: column;
   min-height: 0;
   gap: 100px;
   padding-top: 80px;
+}
+
+main::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(ellipse clamp(500px, 70vw, 900px) clamp(420px, 70vh, 900px) at 15% 18%, var(--glow-left) 0%, transparent 72%),
+    radial-gradient(ellipse clamp(500px, 70vw, 900px) clamp(420px, 70vh, 900px) at 85% 18%, var(--glow-right) 0%, transparent 72%),
+
+    radial-gradient(ellipse clamp(150px, 40vw, 700px) clamp(150px, 45vh, 740px) at 77% 35%, var(--glow-right) 0%, transparent 72%),
+    radial-gradient(ellipse clamp(240px, 45vw, 700px) clamp(200px, 50vh, 740px) at 18% 40%, var(--glow-left) 0%, transparent 72%),
+
+    radial-gradient(ellipse clamp(240px, 60vw, 850px) clamp(200px, 55vh, 850px) at 75% 64%, var(--glow-right) 0%, transparent 72%),
+
+    radial-gradient(ellipse clamp(240px, 40vw, 550px) clamp(200px, 75vh, 850px) at 15% 87%, var(--glow-left) 0%, transparent 60%);
 }
 
 header {
@@ -53,8 +75,93 @@ header {
   height: 24px;
 }
 
+.nav-brand {
+  display: none;
+  align-items: center;
+  gap: 8px;
+
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+}
+
+.nav-toggle {
+  display: none;
+}
+
 .home-link {
   font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 0 24px;
+  }
+
+  header nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-brand {
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 8px;
+
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .nav-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+
+    background: var(--white-100);
+  }
+
+  .nav-list {
+    position: absolute;
+    top: calc(100% + 16px);
+    right: 0;
+    left: 0;
+    z-index: 10;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 12px;
+
+    background: var(--black-200);
+    border-radius: 8px;
+  }
+
+  .nav-list.is-open {
+    display: flex;
+  }
+
+  .nav-list .nav-item:first-child {
+    display: none;
+  }
+
+  .nav-item + .nav-item::before {
+    display: none;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 12px;
+  }
 }
 
 footer {
