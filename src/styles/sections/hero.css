@@ -91,4 +91,24 @@
   .hero__actions {
     padding-inline: 24px;
   }
+
+  .hero__actions {
+    gap: 12px;
+  }
+
+  .hero__actions .btn {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    height: 36px;
+    padding: 0 8px;
+
+    font-size: 16px;
+    line-height: 1.2;
+  }
+
+  .hero__actions .btn img {
+    width: 20px;
+    height: 20px;
+  }
 }
