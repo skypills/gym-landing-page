@@ -2,7 +2,7 @@
 
 A responsive gym landing page built with vanilla HTML, CSS and JavaScript. The layout was implemented from a Figma design and adapted for desktop, tablet and mobile.
 
-Repository: <https://github.com/skypills/gym-landing-page>
+GitHub Pages: <https://skypills.github.io/gym-landing-page/>
 
 ## Features
 
