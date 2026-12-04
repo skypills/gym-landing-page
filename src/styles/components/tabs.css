@@ -22,7 +22,7 @@
 }
 
 .services-tab.is-active {
-  background: var(--gradient-2);
+  background: var(--gradient-tabs);
   border-color: transparent;
 }
 
