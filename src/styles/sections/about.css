@@ -22,7 +22,7 @@
 .about-us .section-title {
   position: absolute;
   bottom: 135px;
-  left: calc(50% - 192.5px);
+  left: calc(34% - 192.5px);
   z-index: 2;
 }
 
