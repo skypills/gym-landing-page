@@ -41,7 +41,7 @@
 }
 
 .package.is-selected {
-  background: var(--gradient-2);
+  background: var(--gradient-packages);
 }
 
 .package__head h4 {
