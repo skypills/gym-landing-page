@@ -27,5 +27,5 @@
 .btn--gradient {
   font-weight: 600;
   color: var(--white-100);
-  background: var(--gradient-2);
+  background: var(--gradient-btn);
 }
